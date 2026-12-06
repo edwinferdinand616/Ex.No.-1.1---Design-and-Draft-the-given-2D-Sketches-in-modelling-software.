@@ -89,7 +89,8 @@ For a 3D part, use Extrude (E) and select the outer region and the profiles you 
 ![image](https://user-images.githubusercontent.com/113594316/198208087-87ed794e-5f1c-4583-82e0-f29699dfc305.png)
 
 ## OUTPUT
-<img width="2106" height="1487" alt="EXP1 1" src="https://github.com/user-attachments/assets/803d69fe-0794-4cc2-99a9-4937d6b3254b" />
+<img width="1185" height="1185" alt="image" src="https://github.com/user-attachments/assets/9e6087ce-e9e1-4105-9674-17a491c0f7ec" />
+
 
 
 ## RESULT
